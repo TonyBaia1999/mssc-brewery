@@ -28,6 +28,12 @@ public class BeerController {
         return new ResponseEntity<>(beerService.getBeerById(beerId), HttpStatus.OK);
     }
 
+    /**
+     * @RequestMapping pezzo importantnittimo del metodo, se lo si dimentica Spring non sa
+     * come mappare il JSON inviato con il beerDTO che deve creare.
+     * @param beerDto
+     * @return
+     */
     @PostMapping // POST - create new beer
     public ResponseEntity handlePost(@RequestBody BeerDto beerDto){
 
